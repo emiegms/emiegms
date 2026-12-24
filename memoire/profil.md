@@ -149,3 +149,7 @@
 - Sa façon de faire : une capture + ce qu'elle veut changer, je modifie en direct.
 - Goûts : bulles en verre transparent (style Boutique), flèches toutes à la même taille et à la même distance du bord.
 - Phrase du jour en notification sur l'écran verrouillé, à l'heure choisie par la membre : réglage ajouté dans l'aperçu ; envoi réel = appli iPhone, code prêt (non testé) dans `app-iphone/PhraseDuJourNotifications.swift`.
+- **Règle d'Émilie : tout ce qu'une membre fait dans l'appli doit être relié à son compte** (elle le retrouve sur un autre téléphone).
+- Écoute : reprise au bon endroit, vitesse 1 ou 1,5, minuteur 15 ou 30 min, notes à relire et à mettre dans l'agenda. Pas encore de vrais audios.
+- Relié dans le code (testé avec une fausse base seulement) : écoute, notes, réglages, brouillons, journal, rituels, agenda. Pas encore relié : messages entre membres, achats, planner « Mes 4 mois » (à vérifier). Le lien d'aperçu est en mode démo : rien ne part vers un compte.
+- Goûts : pas de doré, pas de fond clair dans les conversations, pas de bouton « bloquer » ; platine, noir intense, verre transparent.
