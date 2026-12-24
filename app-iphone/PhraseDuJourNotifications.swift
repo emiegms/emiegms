@@ -8,6 +8,9 @@ import UserNotifications
 /// - iOS garde 64 notifications en attente au maximum : on programme 60 jours d'avance
 ///   et on recharge à chaque ouverture de l'appli.
 ///
+/// Par défaut : activée, chaque jour à 8 h, tant que la membre ne change rien.
+/// Seule condition : elle accepte les notifications quand l'iPhone le demande.
+///
 /// À brancher :
 /// 1. Écran « Mes notifications » : `ReglagePhraseDuJour(phrases: PHRASES)`
 /// 2. À chaque passage de l'appli au premier plan :
@@ -37,7 +40,9 @@ enum PhraseDuJour {
         centre.removePendingNotificationRequests(withIdentifiers: (0..<joursDavance).map { "phrase-\($0)" })
 
         let reglages = UserDefaults.standard
-        guard reglages.bool(forKey: cleActive) else { return }
+        // Rien choisi = activée, à 8 h. iOS n'affiche sa demande d'autorisation qu'une seule fois.
+        guard reglages.object(forKey: cleActive) as? Bool ?? true,
+              await demanderAutorisation() else { return }
         let minutes = reglages.object(forKey: cleMinutes) as? Int ?? minutesParDefaut
 
         let calendrier = Calendar.current
@@ -63,7 +68,7 @@ enum PhraseDuJour {
 /// Interrupteur + choix de l'heure, à poser dans « Mes notifications ».
 struct ReglagePhraseDuJour: View {
     let phrases: [String]
-    @AppStorage(PhraseDuJour.cleActive) private var active = false
+    @AppStorage(PhraseDuJour.cleActive) private var active = true
     @AppStorage(PhraseDuJour.cleMinutes) private var minutes = PhraseDuJour.minutesParDefaut
     @State private var refusee = false
 
