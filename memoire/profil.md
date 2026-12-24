@@ -143,3 +143,9 @@
 - Blocage : session cloud sans accès aux sites des marques, Chrome non branché. **À refaire dans une discussion connectée à Chrome** (prompt copié-collé fourni à Émilie).
 - Mail type : 438 713 vues IG, 445,6K vues TikTok, 57 % femmes, 48 % France, 70 % 18-34 ans. Kit EN : canva.link/kjlffdykyfq92is.
 - Sondages canal (21/10) : résultats toujours à envoyer par captures.
+
+## Appli ÉMIA (24/12/2026)
+- Aperçu web : https://claude.ai/artifact/FU9zBsYDMH5WVMU74b2bYa (Émilie est éditrice, pas propriétaire ; d'autres le modifient aussi : toujours relire avant). Lien public : les pages des 4 ebooks y sont lisibles, à couper par le propriétaire.
+- Sa façon de faire : une capture + ce qu'elle veut changer, je modifie en direct.
+- Goûts : bulles en verre transparent (style Boutique), flèches toutes à la même taille et à la même distance du bord.
+- Phrase du jour en notification sur l'écran verrouillé, à l'heure choisie par la membre : réglage ajouté dans l'aperçu ; envoi réel = appli iPhone, code prêt (non testé) dans `app-iphone/PhraseDuJourNotifications.swift`.
